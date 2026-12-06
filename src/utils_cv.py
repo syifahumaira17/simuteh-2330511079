@@ -40,11 +40,8 @@ def kontras_bercak(kanal, mask_daun, mask_bercak):
 
 def statistik(gray):
     """Ringkasan statistik intensitas untuk mendiagnosis mutu citra."""
-    return {
-        "rerata": round(float(gray.mean()), 1),
-        "simpangan_baku": round(float(gray.std()), 1),
-        "min": int(gray.min()),
-        "maks": int(gray.max()),
-        "persen_gelap": round(100 * float((gray < 50).mean()), 1),
-        "persen_terang": round(100 * float((gray > 205).mean()), 1)
-    }
+    return {"rerata": round(float(gray.mean()), 1),
+            "simpangan_baku": round(float(gray.std()), 1),
+            "min": int(gray.min()), "maks": int(gray.max()),
+            "persen_gelap": round(100 * float((gray < 50).mean()), 1),
+            "persen_terang": round(100 * float((gray > 205).mean()), 1)}
