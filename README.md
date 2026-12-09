@@ -328,7 +328,3 @@ Melalui rangkaian praktikum ini, diperoleh pemahaman mengenai penerapan teknik p
 ## Catatan
 
 Seluruh hasil evaluasi dalam dokumentasi ini mengacu pada hasil eksperimen dan dataset yang digunakan selama praktikum. Hasil tersebut merupakan hasil pengujian pada dataset SIMUTEH dan belum dapat digeneralisasikan untuk seluruh kondisi daun teh di lapangan.
-
-## Sumber dan Penggunaan Bantuan
-
-Dalam pengerjaan proyek ini, referensi pembelajaran dan bantuan AI digunakan secara bertanggung jawab untuk membantu memahami materi, pemrograman, dan penyelesaian kendala teknis. Kode dan hasil praktikum diperiksa serta disesuaikan dengan kebutuhan proyek.
